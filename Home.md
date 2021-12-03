@@ -7,3 +7,10 @@ Nesta wiki iremos detalhar quais tecnologias de data science utilizamos para pre
 Depende de um algoritmo previamente que será responsável por obter os aspectos mais relevantes para nossa analise. Algoritmo esse que é chamado de [Apriori](https://towardsdatascience.com/the-apriori-algorithm-5da3db9aea95).
 
 Feito essa primeira etapa, o algoritmo de Frequent Pattern monta uma arvore de dependencias; com a base de dados contendo os aspectos mais relevantes relacionados aos hábitos, detectados do paciente. Tendo em memórias esses dados devidamente ordenados, faremos uma análise de sua relevância e correlação com os hábitos que melhor se encaixam em seu perfil comportamental.
+
+![fp growth tree](https://www.softwaretestinghelp.com/wp-content/qa/uploads/2019/09/FP-Tree.png)
+## Detector de Anomalias Comportamentais
+### SVN (Support Vector Machine)
+Algoritmo implementado apartir da analise de uma base de dados previamente elaborada e revisada.
+Primeiramente, devemos traçar uma divisão entre os dados que melhor se distinguem dentre si no hiperplano.
+![SVN](https://miro.medium.com/max/1024/1*DW6xRZ9ylA3JMnlfNFuuBg.png)
