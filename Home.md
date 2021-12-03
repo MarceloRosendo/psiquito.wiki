@@ -15,7 +15,8 @@ Algoritmo implementado apartir da analise de uma base de dados previamente elabo
 Primeiramente, devemos traçar uma divisão entre os dados que melhor se distinguem dentre si no hiperplano. Dessa forma, utilizamos várias associações binárias dos dados para segregar os aspectos detectados dos pacientes por meio da assistente virtual.
 
 Utilizando o hiperplano (reta que separa os dados em um gráfico) podemos determinar qual o nível de proximidade de determinadas tendencias e quão próximas estão de comportamentos pouco salutares. 
-![SVN](https://miro.medium.com/max/1024/1*DW6xRZ9ylA3JMnlfNFuuBg.png)
+
+![SVN](https://files.ai-pool.com/a/ef3110c85caab3175a2e07de780854cb.png)
 
 ## Classificação de Sentimentos Através de Desenhos de Crianças
 ### Redes neurais Convolucionais
