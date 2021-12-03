@@ -12,5 +12,7 @@ Feito essa primeira etapa, o algoritmo de Frequent Pattern monta uma arvore de d
 ## Detector de Anomalias Comportamentais
 ### SVN (Support Vector Machine)
 Algoritmo implementado apartir da analise de uma base de dados previamente elaborada e revisada.
-Primeiramente, devemos traçar uma divisão entre os dados que melhor se distinguem dentre si no hiperplano.
+Primeiramente, devemos traçar uma divisão entre os dados que melhor se distinguem dentre si no hiperplano. Dessa forma, utilizamos várias associações binárias dos dados para segregar os aspectos detectados dos pacientes por meio da assistente virtual.
+
+Utilizando o hiperplano (reta que separa os dados em um gráfico) podemos determinar qual o nível de proximidade de determinadas tendencias e quão próximas estão de comportamentos pouco salutares. 
 ![SVN](https://miro.medium.com/max/1024/1*DW6xRZ9ylA3JMnlfNFuuBg.png)
