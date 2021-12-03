@@ -1,6 +1,6 @@
 # Seja bem vindo a Wiki da Psiquito!
 Nesta wiki iremos detalhar quais tecnologias de data science utilizamos para prestar os serviços de nossa assistente virtual.
-
+![Psiquito](https://im3.ezgif.com/tmp/ezgif-3-397462e9a6d9.gif)
 ## Recomendador de mudança de hábitos - FP Growth
 
 ### Frequent Pattern Growth algorithm
